@@ -12,8 +12,8 @@ public class GeoLocation {
 		System.setProperty("webdriver.chrome.driver", "C:\\Amazon\\chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		Map<String,Object> coordinates = new HashMap<String, Object>();
-		coordinates.put("latitude", 28.535517);
-		coordinates.put("longitude", 77.391029);
+		coordinates.put("latitude", 40.719074);
+		coordinates.put("longitude", -74.050552);
 		coordinates.put("accuracy", 10);
 		
 		((ChromeDriver)driver).executeCdpCommand("Emulation.setGeolocationOverride", coordinates);
